@@ -1,0 +1,6 @@
+layer,cognitive_function,technical_implementation,biological_inspiration
+"Perceptual Parser","Symbol recognition and segmentation","Convolutional symbol detectors + sequence chunking","Visual cortex pattern recognition"
+"Grammatical Role Assigner","Syntax analysis and role labeling","Rule-based role assignment + domain grammars","Broca's area syntax processing"
+"Semantic Assembler","Meaning construction from roles","Template-based sentence generation + compositional semantics","Wernicke's area semantic integration"
+"Contextual Adaptor","Pragmatic adjustment and learning","Emotional weighting + memory-guided refinement","Prefrontal cortex executive function"
+"Procedural Memory","Long-term rule acquisition","Experience-based grammar updates + error correction","Hippocampal memory consolidation"

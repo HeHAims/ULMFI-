@@ -1,0 +1,5 @@
+architecture_component,capability,demonstration,llm_comparison
+"Symbolic Parser","Domain-agnostic segmentation","🔥💀👑✨ → [🔥,💀,👑,✨] with emotional weights","LLMs: treats as text tokens without structural awareness"
+"Grammatical Engine","Cross-domain syntax rules","Math: y=noun, +=verb; Emojis: 🌍=noun, 🤝=verb","LLMs: statistical patterns without explicit grammar"
+"Procedural Memory","Experience-based learning","Improves translation of 'Σ' after multiple math contexts","LLMs: static knowledge without interactive learning"
+"Emotional Layer","Cognitive load management","Simplifies '∇×B=μ₀J' for beginners vs experts","LLMs: one-size-fits-all explanations"

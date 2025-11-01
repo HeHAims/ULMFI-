@@ -1,0 +1,4 @@
+input_sequence,processing_path,cognitive_operations,output_explanation
+"🌍🤝🧠","Perceptual→Grammatical→Semantic→Contextual","Segment symbols→Assign roles(N,V,N)→Assemble meaning→Add emotional tone","The world collaborates with intelligence (inspiring tone)"
+"y = mx + b","Perceptual→Grammatical→Semantic→Contextual","Parse operators→Label roles(output,operator,coefficient,variable,constant)→Construct equation→Adjust for beginner","Output y equals slope m times input x plus constant b (simplified)"
+"e^(iπ) + 1 = 0","Perceptual→Grammatical→Semantic→Contextual→Memory","Complex parsing→Advanced role assignment→Mathematical semantics→Expert adaptation→Store pattern","Euler's identity: e^(iπ) plus one equals zero (advanced explanation)"

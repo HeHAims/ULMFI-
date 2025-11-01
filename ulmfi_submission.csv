@@ -1,0 +1,14 @@
+idea_title,idea_description,prototype_link,supporting_files
+"ULMFI: A Novel Cognitive Architecture for Symbolic Reasoning","ULMFI introduces a groundbreaking cognitive architecture that moves beyond neural scaling laws to structured symbolic intelligence. Unlike monolithic LLMs that treat all input as tokens, ULMFI implements a four-layer cognitive process inspired by human language acquisition: perceptual parsing, grammatical role assignment, semantic assembly, and contextual adaptation.
+
+This architecture represents a paradigm shift from statistical pattern matching to explicit reasoning pathways. The system treats mathematical notation, emoji sequences, and code fragments as structured symbolic languages with inherent grammar, enabling faithful translation without hallucination.
+
+Core innovations include:
+- **Symbolic Parser**: Converts raw symbols into cognitive representations
+- **Role-Based Grammar Engine**: Applies linguistic constraints across domains
+- **Emotional Context Layer**: Modulates explanations based on cognitive load
+- **Procedural Memory**: Learns translation rules through interaction
+
+ULMFI demonstrates that intelligence emerges not from model scale but from architectural design. By separating perception, grammar, semantics, and context into specialized modules, it achieves transparent, explainable reasoning while requiring orders of magnitude less computation than contemporary approaches.
+
+Impact: Enables reliable AI tutors, technical accessibility tools, and safe AI systems that can explain their reasoning processes. The architecture provides a blueprint for next-generation AI that understands rather than just generates.","https://github.com/HeHAims/cmis","cognitive_architecture_diagram.csv,module_interactions.csv,reasoning_examples.csv,ulmfi_pseudocode.py"
